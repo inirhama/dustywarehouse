@@ -54,12 +54,25 @@
       .alter-ego:hover {
         color: #585858; 
       }
+
+       /* =========================================
+         MOBILE RESPONSIVE FIX FOR ABOUT ME PAGE
+         ========================================= */
+      @media (max-width: 600px) {
+        .simple-header {
+          margin-top: 20px; /* Less space at the top */
+        }
+        
+        .about-text, .about-list {
+          max-width: 85%; /* Makes text much wider and easier to read on phones */
+        }
+      }
     </style>
   </head>
 
   <body>
     <img src="images/Ash.png" alt="Personal logo" class="center-image" />
-    
+
     <main class="page-content">
     <div class="simple-header">
       <h1>About Me</h1>

@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1 {
+  font-family:
+    JetBrains Mono,
+    monospace;
+  font-size: 4rem;
+  font-weight: bold;
+  width: 100%;
+}
+
+body {
+  background-color: #1f1f1f;
+  color: #f1f1f1;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.middle-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.subtitle {
+  font-family: Inter, sans-serif;
+  font-size: 1.2rem;
+  font-weight: 400;
+  margin-top: 1px;
+  margin-bottom: 0;
+}
+
+.center-image {
+  display: block;
+  width: 40px;
+  height: auto;
+  margin: 0 auto;
+  margin-top: 15px;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #1a1a1a;
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.nav-btns {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.btn {
+  padding: 8px 16px;
+  font-family:
+    JetBrains Mono,
+    monospace;
+  font-size: 1rem;
+  text-decoration: none;
+  color: #f1f1f1;
+  border: 2px solid #f1f1f1;
+  background-color: transparent;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn:hover {
+  background-color: #f1f1f1;
+  color: #1f1f1f;
+  cursor: pointer;
+}
+
+.bottom-nav-btns {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+}
+
+.bottom-btn {
+  padding: 8px 16px;
+  font-family:
+    JetBrains Mono,
+    monospace;
+  font-size: 1rem;
+  text-decoration: none;
+  color: #ef4444;
+  border: 2px solid #ef4444;
+  background-color: transparent;
+  transition: all 0.2s ease-in-out;
+}
+
+.bottom-btn:hover {
+  background-color: #ef4444;
+  color: #f1f1f1;
+  cursor: pointer;
+}
+
+/* =========================================
+   MOBILE RESPONSIVE FIX
+   ========================================= */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2.8rem; /* Shrinks the massive title slightly */
+  }
+
+  .subtitle {
+    font-size: 1rem; /* Shrinks the subtitle slightly */
+    margin-bottom: 10px;
+  }
+
+  .nav-btns {
+    flex-direction: column; /* Stacks the 3 buttons vertically */
+    width: 100%;
+    max-width: 250px; /* Keeps the stack neat and centered */
+    gap: 10px; /* Tightens the gap between stacked buttons */
+  }
+
+  .bottom-nav-btns {
+    width: 100%;
+    max-width: 250px;
+    margin-top: 10px;
+  }
+
+  .btn, .bottom-btn {
+    width: 100%; /* Makes the buttons stretch to fill the max-width */
+    text-align: center;
+    display: block;
+  }
+}
