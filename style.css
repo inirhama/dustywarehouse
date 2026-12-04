@@ -91,6 +91,7 @@ body {
 }
 
 .bottom-btn {
+  display: inline-block;
   padding: 8px 16px;
   font-family:
     JetBrains Mono,
