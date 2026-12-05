@@ -13,9 +13,9 @@ h1 {
   display: flex;
   justify-content: center;
   align-items: center;
+  white-space: nowrap;
   min-width: 100%;
   margin: 0 auto;
-  white-space: nowrap;
   width: 100%;
 }
 
