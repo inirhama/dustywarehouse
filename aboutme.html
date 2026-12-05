@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="style.css" />
     <link rel="icon" type="image/png" href="images/icon.png" />
+
     <title>Dusty Warehouse</title>
 
     <style>
@@ -56,9 +57,7 @@
         color: #585858; 
       }
 
-       /* =========================================
-         MOBILE RESPONSIVE FIX FOR ABOUT ME PAGE
-         ========================================= */
+       /* Mobile Fixes */
       @media (max-width: 600px) {
         .simple-header {
           margin-top: 20px; /* Less space at the top */
@@ -76,7 +75,9 @@
 
     <main class="page-content">
     <div class="simple-header">
-      <h1>About Me</h1>
+      <h1>
+        <span id="typing-text"></span><span class="cursor">_</span>
+      </h1>
       <p class="subtitle">Mungkin lu pengen tau, mungkin gak, yaudah gapape.</p>
     </div>
 
@@ -98,11 +99,11 @@
     <p class="about-text">
       Dan izinkan gue ngepromosiin "alter ego" gue:
     </p>
-    <ul style="font-family: JetBrains Mono, monospace; text-decoration: none;" class="about-text">
+    <ul style="font-family: JetBrains Mono, monospace; text-decoration: none; list-style-type: square;" class="about-text">
       <li>Ash (Ashtrile): <a href="https://instagram.com/workby.ash" class="alter-ego">Desain Grafis</a></li>
       <li>Zhen (zengrdn): <a href="https://zengrdn.substack.com" class="alter-ego">Substack</a></li>
     </ul>
-      
+
     <a href="index.html" class="go-home">Sekian, terima kasih.</a>
     </main>
 
@@ -111,5 +112,32 @@
         &copy; 2026 Ngurah Rhama, all right reserved
       </p>
     </footer>
+
+    <script>
+      // The text you want to type out
+      const textToType = "About Me";
+
+      // Find the HTML elements
+      const textElement = document.getElementById("typing-text");
+
+      // Keep track of which letter we are on
+      let index = 0;
+
+      // The typing function
+      function typeWriter() {
+        // If we haven't finished typing the whole word...
+        if (index < textToType.length) {
+          // Add the next letter to the HTML
+          textElement.innerHTML += textToType.charAt(index);
+          // Move to the next letter
+          index++;
+          // Wait 150 milliseconds before typing the next letter
+          setTimeout(typeWriter, 150);
+        }
+      }
+
+      // Start the typing animation immediately when the page loads
+      typeWriter();
+    </script>
   </body>
 </html>

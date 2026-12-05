@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="style.css" />
     <link rel="icon" type="image/png" href="images/icon.png" />
+    
     <title>Dusty Warehouse</title>
   </head>
 
@@ -12,13 +13,17 @@
     <img src="images/Ash.png" alt="Personal logo" class="center-image" />
 
     <div class="middle-text">
-      <h1>Welcome!</h1>
+      <h1><span id="typing-text"></span><span class="cursor">_</span></h1>
       <p class="subtitle">Kata gue mah, "Niatin dulu, baru bikin"</p>
 
       <div class="nav-btns">
         <a href="https://www.behance.net/ngrhmaa_" class="btn">Bēhance</a>
         <a href="https://boxd.it/lU0lv" class="btn">Letterboxd</a>
-        <a href="https://open.spotify.com/user/q1v3aavojjkof9vbuvfyewmpa" class="btn">Spotify</a>
+        <a
+          href="https://open.spotify.com/user/q1v3aavojjkof9vbuvfyewmpa"
+          class="btn"
+          >Spotify</a
+        >
       </div>
 
       <div class="bottom-nav-btns">
@@ -26,10 +31,49 @@
       </div>
     </div>
 
+    <div class="contact-text">
+      <a href="https://wa.me/082112170798" target="_blank">WhatsApp</a>
+      <span>•</span>
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=therhamaa@gmail.com" target="_blank">Email</a>
+    </div>
+
     <footer class="site-footer">
-      <p style="font-family: Jetbrains Mono, monospace">
+      <p
+        style="
+          font-family:
+            Jetbrains Mono,
+            monospace;
+        "
+      >
         &copy; 2026 Ngurah Rhama, all right reserved
       </p>
     </footer>
+
+    <script>
+      // The text you want to type out
+      const textToType = "Welcome!";
+
+      // Find the HTML elements
+      const textElement = document.getElementById("typing-text");
+
+      // Keep track of which letter we are on
+      let index = 0;
+
+      // The typing function
+      function typeWriter() {
+        // If we haven't finished typing the whole word...
+        if (index < textToType.length) {
+          // Add the next letter to the HTML
+          textElement.innerHTML += textToType.charAt(index);
+          // Move to the next letter
+          index++;
+          // Wait 150 milliseconds before typing the next letter
+          setTimeout(typeWriter, 150);
+        }
+      }
+
+      // Start the typing animation immediately when the page loads
+      typeWriter();
+    </script>
   </body>
 </html>

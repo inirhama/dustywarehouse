@@ -10,6 +10,10 @@ h1 {
     monospace;
   font-size: 4rem;
   font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  white-space: nowrap;
   width: 100%;
 }
 
@@ -31,11 +35,16 @@ body {
 }
 
 .subtitle {
+  color: #afafaf;
   font-family: Inter, sans-serif;
   font-size: 1.2rem;
   font-weight: 400;
   margin-top: 1px;
   margin-bottom: 0;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 15px;
 }
 
 .center-image {
@@ -91,7 +100,6 @@ body {
 }
 
 .bottom-btn {
-  display: inline-block;
   padding: 8px 16px;
   font-family:
     JetBrains Mono,
@@ -110,12 +118,51 @@ body {
   cursor: pointer;
 }
 
-/* =========================================
-   MOBILE RESPONSIVE FIX
-   ========================================= */
+.cursor {
+  font-weight: 400;
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+.contact-text {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 1rem;
+  margin-top: auto;
+  padding-bottom: 20px;
+
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.contact-text a {
+  color: #f1f1f1;
+  text-decoration: none;
+  transition: color 0.2s ease-in-out;
+}
+
+.contact-text a:hover {
+  color: #888;
+}
+
+.contact-text span {
+  color: #5f5f5f;
+  margin: 0 5px;
+}
+
+/* Mobile Fixes */
 @media (max-width: 600px) {
   h1 {
-    font-size: 2.8rem; /* Shrinks the massive title slightly */
+    font-size: 2.5rem; /* Shrinks the massive title slightly */
   }
 
   .subtitle {
@@ -136,7 +183,8 @@ body {
     margin-top: 10px;
   }
 
-  .btn, .bottom-btn {
+  .btn,
+  .bottom-btn {
     width: 100%; /* Makes the buttons stretch to fill the max-width */
     text-align: center;
     display: block;
