@@ -16,6 +16,7 @@ h1 {
   white-space: nowrap;
   min-width: 100%;
   margin: 0 auto;
+  position: relative;
   width: 100%;
 }
 
@@ -122,6 +123,8 @@ body {
 
 .cursor {
   font-weight: 400;
+  position: absolute;
+  margin-left: 5px;
   animation: blink 1s step-end infinite;
 }
 
