@@ -62,7 +62,6 @@ body {
   padding: 20px;
   background-color: #1a1a1a;
   font-size: 0.9rem;
-  color: #888;
 }
 
 .site-footer p {
@@ -140,7 +139,6 @@ body {
   font-size: 1rem;
   margin-top: auto;
   padding-bottom: 20px;
-
   justify-content: center;
   align-items: center;
   text-align: center;
